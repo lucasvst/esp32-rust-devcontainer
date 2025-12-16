@@ -26,6 +26,9 @@ embassy = ["esp-idf-svc/embassy-sync", "esp-idf-svc/critical-section", "esp-idf-
 [dependencies]
 log = "0.4"
 esp-idf-svc = { version = "0.51", default-features = false }
+ssd1306 = "0.9.0"
+embedded-graphics = "0.8.1"
+anyhow = "1.0.100"
 
 [build-dependencies]
 embuild = { version = "0.32.0", features = ["espidf"] }
