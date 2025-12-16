@@ -1,0 +1,13 @@
+[build]
+target = "xtensa-esp32-espidf"
+
+[target.xtensa-esp32-espidf]
+linker = "ldproxy"
+runner = "espflash flash --monitor"
+
+[alias]
+# shorthand options
+rm = "run --monitor"
+
+[unstable]
+build-std = ["std", "panic_abort"]

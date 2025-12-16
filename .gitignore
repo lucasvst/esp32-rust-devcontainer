@@ -1,0 +1,28 @@
+# Rust
+/target
+**/*.rs.bk
+
+# ESP-IDF & Embuild (Build artifacts and downloaded tools)
+.embuild/
+build/
+sdkconfig
+sdkconfig.old
+sdkconfig.ci
+
+# Integration
+.antigravity-server/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Typescript / Node (if any web frontend is added later)
+node_modules/
+
+# VS Code (Allow settings/launch/tasks, ignore local history/state)
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+!.vscode/*.code-snippets
