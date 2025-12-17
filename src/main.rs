@@ -33,7 +33,7 @@ fn main() -> anyhow::Result<()> {
     let i2c_driver = I2cDriver::new(i2c, sda, scl, &config)?;
 
     let interface = I2CDisplayInterface::new(i2c_driver);
-    let mut display = Ssd1306::new(interface, DisplaySize128x64, DisplayRotation::Rotate0)
+    let mut display = Ssd1306::new(interface, DisplaySize128x64, DisplayRotation::Rotate180)
         .into_buffered_graphics_mode();
     
     display.init().unwrap();
